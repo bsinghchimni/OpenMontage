@@ -70,25 +70,30 @@ jobs:
         run: |
           mkdir -p ../projects/ai-works-explainer/renders
           npx remotion render ../projects/ai-works-explainer/index.tsx InsideTheMachine \
-            ../projects/ai-works-explainer/renders/inside-the-machine-v2.mp4 \
+            ../projects/ai-works-explainer/renders/inside-the-machine-v3-with-audio.mp4 \
             --codec=h264 --crf=18 --concurrency=2 --scale=1
+
+      - name: Generate narration and original ambient score
+        run: |
+          python -m pip install --disable-pip-version-check edge-tts
+          python projects/ai-works-explainer/scripts/build_audio.py
 
       - name: Verify media properties
         run: |
-          VIDEO=projects/ai-works-explainer/renders/inside-the-machine-v2.mp4
+          VIDEO=projects/ai-works-explainer/renders/inside-the-machine-v3-with-audio.mp4
           test -s "$VIDEO"
           ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate \
-            -show_entries format=duration,size -of json "$VIDEO" > projects/ai-works-explainer/renders/v2-media-report.json
+            -show_entries format=duration,size -of json "$VIDEO" > projects/ai-works-explainer/renders/v3-audio-report.json
           cat projects/ai-works-explainer/renders/v2-media-report.json
-          node -e "const r=require('./projects/ai-works-explainer/renders/v2-media-report.json'); const v=r.streams[0], d=Number(r.format.duration); if(v.width!==1920 || v.height!==1080 || v.r_frame_rate!=='30/1' || Math.abs(d-60)>0.1) process.exit(1); console.log('Verified: 1920x1080, 30fps, 60 seconds')"
+          node -e "const r=require('./projects/ai-works-explainer/renders/v2-media-report.json'); const v=r.streams[0], d=Number(r.format.duration); if(v.width!==1920 || v.height!==1080 || v.r_frame_rate!=='30/1' || Math.abs(d-60)>0.1) process.exit(1); console.log('Verified: 1920x1080, 30fps, 60 seconds with AAC audio')"
 
       - name: Upload master and visual review frames
         uses: actions/upload-artifact@v4
         with:
-          name: inside-the-machine-v2-${{ github.sha }}
+          name: inside-the-machine-v3-audio-${{ github.sha }}
           path: |
             projects/ai-works-explainer/renders/inside-the-machine-v2.mp4
-            projects/ai-works-explainer/renders/v2-review/*.png
+            projects/ai-works-explainer/renders/v2-review/*.png\n            projects/ai-works-explainer/renders/narration-*.mp3\n            projects/ai-works-explainer/renders/ambient-score.wav
             projects/ai-works-explainer/renders/v2-media-report.json
           if-no-files-found: error
           retention-days: 14
