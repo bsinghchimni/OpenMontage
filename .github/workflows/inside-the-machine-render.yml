@@ -43,11 +43,16 @@ jobs:
         working-directory: remotion-composer
         run: npm ci
 
+      - name: Acquire rights-documented photographic plates
+        run: python projects/ai-works-explainer/scripts/download_visual_assets.py
+
       - name: Stage atelier source beside Remotion dependencies
         run: |
           mkdir -p remotion-composer/projects
           rm -rf remotion-composer/projects/ai-works-explainer
           cp -a projects/ai-works-explainer remotion-composer/projects/ai-works-explainer
+          mkdir -p remotion-composer/public/visual-assets
+          cp -a projects/ai-works-explainer/visual-assets/. remotion-composer/public/visual-assets/
 
       - name: Validate composition entry and project metadata
         run: |
