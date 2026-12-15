@@ -127,7 +127,7 @@ const SceneTwo: React.FC = () => {
 const SceneThree: React.FC = () => {
   const f=useCurrentFrame();
   const layers=[3,5,6,4]; const xs=[290,690,1090,1490];
-  const nodes=layers.map((n,l)=>Array.from({length:n},(_,i)=>({x:xs[l],y:310+i*(390/(n-1||1))})));
+  const nodes=layers.map((n,l)=>Array.from({length:n},(_,i)=>({x:xs[l],y:130+i*(390/(n-1||1))})));
   const learn=interpolate(f,[20,260],[0,1],{...clamp,easing:Easing.inOut(Easing.quad)});
   return <AbsoluteFill style={{background:C.ink,color:C.paper,overflow:"hidden"}}>
     <GrainGrid dark/>
