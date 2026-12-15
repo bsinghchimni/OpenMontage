@@ -42,6 +42,12 @@ jobs:
         working-directory: remotion-composer
         run: npm ci
 
+      - name: Stage atelier source beside Remotion dependencies
+        run: |
+          mkdir -p remotion-composer/projects
+          rm -rf remotion-composer/projects/ai-works-explainer
+          cp -a projects/ai-works-explainer remotion-composer/projects/ai-works-explainer
+
       - name: Validate composition entry and project metadata
         run: |
           test -s projects/ai-works-explainer/index.tsx
