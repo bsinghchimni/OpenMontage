@@ -1,0 +1,49 @@
+{
+  "title": "Inside the Machine — cinematic polish pass",
+  "format": {
+    "duration_seconds": 60,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  },
+  "direction": "Editorial motion-graphics finish: subtle continuous camera push, edge vignette, fine film grain, restrained moving light sweep and scan-line texture. Preserve the approved scientific narration and six-section structure.",
+  "shots": [
+    {
+      "time": "00:00–00:08",
+      "beat": "Hook",
+      "visual": "Large typographic thesis with a stream of symbolic fragments; controlled push-in."
+    },
+    {
+      "time": "00:08–00:18",
+      "beat": "Data",
+      "visual": "Four distinct information modalities arranged as a visual field, not a list of bullet points."
+    },
+    {
+      "time": "00:18–00:30",
+      "beat": "Training",
+      "visual": "Neural network connections illuminate and pulse to suggest iterative parameter adjustment."
+    },
+    {
+      "time": "00:30–00:40",
+      "beat": "Inference",
+      "visual": "Prompt passes through the trained model and resolves into candidate output scores."
+    },
+    {
+      "time": "00:40–00:49",
+      "beat": "Applications",
+      "visual": "Medical research, education and robotics visual vignettes."
+    },
+    {
+      "time": "00:49–01:00",
+      "beat": "Limits and close",
+      "visual": "Typographic caution about prediction versus truth; restrained final thesis."
+    }
+  ],
+  "finish": "Subtle grain, vignette, fine scan-line motion, slow global camera push and low-contrast light sweep. Avoid heavy overlays that compromise caption legibility.",
+  "science": [
+    "Training adjusts parameters using examples and error signals.",
+    "Inference uses learned parameters to produce outputs; it is distinct from training.",
+    "Candidate scores are illustrative, not universal calibrated probabilities.",
+    "AI output can be useful and fluent without being guaranteed true."
+  ]
+}
