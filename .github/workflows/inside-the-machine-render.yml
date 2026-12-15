@@ -98,7 +98,7 @@ jobs:
             projects/ai-works-explainer/renders/v2-review/*.png
             projects/ai-works-explainer/renders/narration-*.mp3
             projects/ai-works-explainer/renders/ambient-score.wav
-            projects/ai-works-explainer/renders/v3-audio-stream-report.json\n            projects/ai-works-explainer/renders/narration-*.mp3\n            projects/ai-works-explainer/renders/ambient-score.wav
+            projects/ai-works-explainer/renders/v3-audio-stream-report.json
             projects/ai-works-explainer/renders/v3-media-report.json
           if-no-files-found: error
           retention-days: 14
