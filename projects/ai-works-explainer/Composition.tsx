@@ -259,13 +259,26 @@ const SceneSix: React.FC = () => {
 };
 
 export const Scene: React.FC<SceneProps> = () => (
-  <AbsoluteFill style={{background:C.paper,fontFamily:sans}}>
+  <AbsoluteFill style={{background:C.ink,fontFamily:sans,overflow:"hidden"}}><AbsoluteFill style={{transform:"scale(1.018)",transformOrigin:"center center"}}>
     <Sequence from={0} durationInFrames={240}><SceneOne/></Sequence>
     <Sequence from={240} durationInFrames={300}><SceneTwo/></Sequence>
     <Sequence from={540} durationInFrames={360}><SceneThree/></Sequence>
     <Sequence from={900} durationInFrames={360}><SceneFour/></Sequence>
     <Sequence from={1260} durationInFrames={330}><SceneFive/></Sequence>
     <Sequence from={1590} durationInFrames={210}><SceneSix/></Sequence>
+  </AbsoluteFill>
+  <AbsoluteFill style={{pointerEvents:"none",overflow:"hidden"}}>
+    <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+      <defs>
+        <radialGradient id="cinemaVignette"><stop offset="48%" stopColor="#000" stopOpacity="0"/><stop offset="100%" stopColor="#080D0D" stopOpacity=".34"/></radialGradient>
+        <linearGradient id="cinemaSweep" x1="0" x2="1"><stop stopColor="#fff" stopOpacity="0"/><stop offset=".5" stopColor="#fff" stopOpacity=".07"/><stop offset="1" stopColor="#fff" stopOpacity="0"/></linearGradient>
+      </defs>
+      <rect width="1920" height="1080" fill="url(#cinemaVignette)"/>
+      {Array.from({length:260},(_,i)=><circle key={i} cx={(i*7919)%1920} cy={(i*3571)%1080} r={.45+(i%4)*.28} fill="#fff" opacity={.035+(i%5)*.009}/>)}
+      {Array.from({length:9},(_,i)=><path key={i} d={`M0 ${i*135+((useCurrentFrame()*0.35)%135)} H1920`} stroke="#fff" strokeWidth="1" opacity=".025"/>)}
+      <rect x={-900+((useCurrentFrame()*5)%3300)} y="0" width="420" height="1080" fill="url(#cinemaSweep)" opacity=".22" transform="skewX(-12)"/>
+    </svg>
+  </AbsoluteFill>
   </AbsoluteFill>
 );
 
