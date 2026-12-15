@@ -1,4 +1,5 @@
 name: Inside the Machine — automated render
+# Cinematic finish and expanded visual review pass.
 
 on:
   workflow_dispatch:
