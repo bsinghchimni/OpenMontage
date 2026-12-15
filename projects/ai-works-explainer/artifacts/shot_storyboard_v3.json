@@ -1,49 +1,85 @@
 {
-  "title": "Inside the Machine — cinematic polish pass",
-  "format": {
-    "duration_seconds": 60,
-    "fps": 30,
-    "width": 1920,
-    "height": 1080
-  },
-  "direction": "Editorial motion-graphics finish: subtle continuous camera push, edge vignette, fine film grain, restrained moving light sweep and scan-line texture. Preserve the approved scientific narration and six-section structure.",
+  "title": "Inside the Machine — cinematic sequence map",
+  "format": { "duration_seconds": 60, "fps": 30, "width": 1920, "height": 1080 },
+  "direction": "A continuous visual argument, not a deck of slides. Use full-frame motion fields, motivated transitions, changing scale, and alternating dark/light environments. Text is a precise editorial accent; the mechanism remains the subject.",
   "shots": [
     {
-      "time": "00:00–00:08",
-      "beat": "Hook",
-      "visual": "Large typographic thesis with a stream of symbolic fragments; controlled push-in."
+      "time": "00:00–00:08", "frames": [0, 239], "beat": "Hook / question",
+      "visual": "A constellation of signal fragments converges toward a central field as the title resolves. The camera pushes through the field; typography establishes the question rather than presenting a list.",
+      "motion": "Slow push-in; fragments drift inward; title and rule reveal in staggered timing.",
+      "sound": "Low tonal bed, restrained granular ticks, subtle rise into the first cut.",
+      "science": "Frame the film's central distinction: learned statistical patterns are not human-like understanding."
     },
     {
-      "time": "00:08–00:18",
-      "beat": "Data",
-      "visual": "Four distinct information modalities arranged as a visual field, not a list of bullet points."
+      "time": "00:08–00:18", "frames": [240, 539], "beat": "Data / modalities",
+      "visual": "Language, image patches, audio waveforms and numerical arrays occupy four different visual textures in one shared field.",
+      "motion": "Parallax-like vertical drift and asynchronous signal motion; maintain a common directional flow toward machine-readable representation.",
+      "sound": "Fine texture changes by modality; no literal keyboard or stock-tech clichés.",
+      "science": "Examples can be text, images, audio, and numerical measurements; data preparation and representation depend on the task."
     },
     {
-      "time": "00:18–00:30",
-      "beat": "Training",
-      "visual": "Neural network connections illuminate and pulse to suggest iterative parameter adjustment."
+      "time": "00:18–00:23", "frames": [540, 689], "beat": "Representation",
+      "visual": "Raw modality patterns transform into tokens, patches and structured feature-like elements that travel through depth.",
+      "motion": "A left-to-right transformation with layered depth and a travelling light pulse.",
+      "sound": "Soft granular transition and a focused transient at the representation hand-off.",
+      "science": "Avoid implying all AI systems use one universal encoding; these are illustrative representations."
     },
     {
-      "time": "00:30–00:40",
-      "beat": "Inference",
-      "visual": "Prompt passes through the trained model and resolves into candidate output scores."
+      "time": "00:23–00:30", "frames": [690, 899], "beat": "Network / training",
+      "visual": "A neural network fills the frame. Connections illuminate, signals propagate, and parameter labels anchor the abstract mechanism.",
+      "motion": "Pulses travel across connections; selected edges change emphasis to imply updates over repeated examples.",
+      "sound": "Subtle rhythmic pulses that build without becoming a game-like interface.",
+      "science": "Training adjusts model parameters using data and an optimization procedure; the network graphic is conceptual, not a literal map of a deployed model."
     },
     {
-      "time": "00:40–00:49",
-      "beat": "Applications",
-      "visual": "Medical research, education and robotics visual vignettes."
+      "time": "00:30–00:35", "frames": [900, 1049], "beat": "Optimization loop",
+      "visual": "Prediction, comparison, error calculation and parameter adjustment form a repeated loop.",
+      "motion": "A travelling highlight cycles through the four stages; emphasize iteration rather than a one-pass pipeline.",
+      "sound": "Four restrained rhythmic accents; loop closes seamlessly.",
+      "science": "For supervised learning, predictions can be compared with targets and a loss signal can guide parameter updates; not every training method uses this exact target-based loop."
     },
     {
-      "time": "00:49–01:00",
-      "beat": "Limits and close",
-      "visual": "Typographic caution about prediction versus truth; restrained final thesis."
+      "time": "00:35–00:40", "frames": [1050, 1199], "beat": "Inference / prompt",
+      "visual": "A new prompt enters a trained model. The training context recedes; the learned parameters remain as the active mechanism.",
+      "motion": "Prompt travels into the model; camera shifts from input plane to model interior.",
+      "sound": "Brief tonal reset separates training from use.",
+      "science": "Inference uses learned parameters to compute an output; it is distinct from updating parameters during training."
+    },
+    {
+      "time": "00:40–00:45", "frames": [1200, 1349], "beat": "Next-token selection",
+      "visual": "Candidate continuations appear as ranked illustrative scores, with the leading candidate emphasized.",
+      "motion": "Bars resolve sequentially; avoid presenting the values as calibrated confidence or factual certainty.",
+      "sound": "Small rising ticks resolve on the selected continuation.",
+      "science": "For autoregressive language models, next-token distributions help generate text one token at a time; this is one model family, not all AI."
+    },
+    {
+      "time": "00:45–00:53", "frames": [1350, 1589], "beat": "Applications",
+      "visual": "Three distinct visual studies: scientific signal analysis, adaptive educational support, and a robot perceiving and acting in an environment.",
+      "motion": "Motivated visual match-cuts between studies; each application gets its own visual grammar.",
+      "sound": "Three restrained scene-specific textures over a continuous score.",
+      "science": "Applications support human workflows; avoid implying autonomous diagnosis, guaranteed learning gains, or unrestricted robotic capability."
+    },
+    {
+      "time": "00:53–00:58", "frames": [1590, 1739], "beat": "Limits / evaluation",
+      "visual": "A fluent-sounding output is set against source, context and verification checks.",
+      "motion": "A visual emphasis line resolves; evidence checks appear as an evaluation process, not decorative UI.",
+      "sound": "Music opens space; remove busy effects so the caution lands clearly.",
+      "science": "Plausible generated output can be wrong; verification should be proportional to consequence and domain."
+    },
+    {
+      "time": "00:58–01:00", "frames": [1740, 1799], "beat": "Close / human judgment",
+      "visual": "The visual field quiets. The closing thesis resolves in two deliberate lines with generous negative space.",
+      "motion": "Slow final reveal; hold the final frame cleanly.",
+      "sound": "Resolve the score without an abrupt cutoff.",
+      "science": "Close on the complementary roles of machine pattern processing and human evaluation."
     }
   ],
-  "finish": "Subtle grain, vignette, fine scan-line motion, slow global camera push and low-contrast light sweep. Avoid heavy overlays that compromise caption legibility.",
+  "finish": "Preserve legibility and contrast. Prefer motivated transitions and visual continuity over repeated title-card compositions. Grain, scan texture and vignette remain subtle and must not obscure fine scientific detail.",
   "science": [
-    "Training adjusts parameters using examples and error signals.",
-    "Inference uses learned parameters to produce outputs; it is distinct from training.",
-    "Candidate scores are illustrative, not universal calibrated probabilities.",
-    "AI output can be useful and fluent without being guaranteed true."
+    "Training updates parameters; inference uses the trained parameters to produce outputs.",
+    "Illustrative network diagrams are conceptual, not literal architecture diagrams.",
+    "Token scores shown in the film are illustrative and must not be called calibrated probabilities.",
+    "Autoregressive next-token generation is one important language-model mechanism, not a universal description of AI.",
+    "A fluent output is not necessarily true; consequential outputs require evidence-based evaluation."
   ]
 }
