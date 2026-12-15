@@ -70,7 +70,7 @@ jobs:
         run: |
           mkdir -p ../projects/ai-works-explainer/renders
           npx remotion render ../projects/ai-works-explainer/index.tsx InsideTheMachine \
-            ../projects/ai-works-explainer/renders/inside-the-machine-v3-with-audio.mp4 \
+            ../projects/ai-works-explainer/renders/inside-the-machine-v3-picture.mp4 \
             --codec=h264 --crf=18 --concurrency=2 --scale=1
 
       - name: Generate narration and original ambient score
