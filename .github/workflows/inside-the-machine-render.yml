@@ -1,0 +1,88 @@
+name: Inside the Machine — automated render
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - quality/inside-the-machine-redesign
+    paths:
+      - "projects/ai-works-explainer/**"
+      - "remotion-composer/package.json"
+      - "remotion-composer/package-lock.json"
+      - ".github/workflows/inside-the-machine-render.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: inside-the-machine-render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion-composer/package-lock.json
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Remotion dependencies
+        working-directory: remotion-composer
+        run: npm ci
+
+      - name: Validate composition entry and project metadata
+        run: |
+          test -s projects/ai-works-explainer/index.tsx
+          test -s projects/ai-works-explainer/Composition.tsx
+          test -s projects/ai-works-explainer/Root.tsx
+          node -e "const p=require('./projects/ai-works-explainer/artifacts/props.json'); if(p.durationInFrames!==1800 || p.fps!==30) process.exit(1); console.log('60-second 30fps project metadata verified')"
+
+      - name: Render six scene review frames
+        working-directory: remotion-composer
+        run: |
+          mkdir -p ../projects/ai-works-explainer/renders/v2-review
+          for frame in 120 390 720 1080 1425 1695; do
+            npx remotion still ../projects/ai-works-explainer/index.tsx InsideTheMachine \
+              ../projects/ai-works-explainer/renders/v2-review/scene-${frame}.png \
+              --frame=${frame} --scale=0.5 --log=error
+          done
+
+      - name: Render 1080p master
+        working-directory: remotion-composer
+        run: |
+          mkdir -p ../projects/ai-works-explainer/renders
+          npx remotion render ../projects/ai-works-explainer/index.tsx InsideTheMachine \
+            ../projects/ai-works-explainer/renders/inside-the-machine-v2.mp4 \
+            --codec=h264 --crf=18 --concurrency=2 --scale=1
+
+      - name: Verify media properties
+        run: |
+          VIDEO=projects/ai-works-explainer/renders/inside-the-machine-v2.mp4
+          test -s "$VIDEO"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate \
+            -show_entries format=duration,size -of json "$VIDEO" > projects/ai-works-explainer/renders/v2-media-report.json
+          cat projects/ai-works-explainer/renders/v2-media-report.json
+          node -e "const r=require('./projects/ai-works-explainer/renders/v2-media-report.json'); const v=r.streams[0], d=Number(r.format.duration); if(v.width!==1920 || v.height!==1080 || v.r_frame_rate!=='30/1' || Math.abs(d-60)>0.1) process.exit(1); console.log('Verified: 1920x1080, 30fps, 60 seconds')"
+
+      - name: Upload master and visual review frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: inside-the-machine-v2-${{ github.sha }}
+          path: |
+            projects/ai-works-explainer/renders/inside-the-machine-v2.mp4
+            projects/ai-works-explainer/renders/v2-review/*.png
+            projects/ai-works-explainer/renders/v2-media-report.json
+          if-no-files-found: error
+          retention-days: 14
