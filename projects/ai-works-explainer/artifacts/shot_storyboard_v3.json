@@ -1,80 +1,135 @@
 {
   "title": "Inside the Machine — cinematic sequence map",
-  "format": { "duration_seconds": 60, "fps": 30, "width": 1920, "height": 1080 },
-  "direction": "A continuous visual argument, not a deck of slides. Use full-frame motion fields, motivated transitions, changing scale, and alternating dark/light environments. Text is a precise editorial accent; the mechanism remains the subject.",
+  "format": {
+    "duration_seconds": 60,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  },
+  "direction": "Documentary-cinematic explainer: licensed photographic plates establish real-world scale and material; restrained motion graphics reveal the underlying computational mechanism. No card-deck layouts. Use full-bleed image environments, motivated camera movement, foreground/midground overlays, and sparse editorial type.",
   "shots": [
     {
-      "time": "00:00–00:08", "frames": [0, 239], "beat": "Hook / question",
-      "visual": "A constellation of signal fragments converges toward a central field as the title resolves. The camera pushes through the field; typography establishes the question rather than presenting a list.",
-      "motion": "Slow push-in; fragments drift inward; title and rule reveal in staggered timing.",
+      "time": "00:00–00:08",
+      "frames": [
+        0,
+        239
+      ],
+      "beat": "Hook / question",
+      "visual": "Full-bleed licensed photograph of a data-center aisle; title emerges from the dark negative space while fine signal traces converge toward the compute racks.",
+      "motion": "Slow dolly-in crop with parallax signal traces and staggered title reveal.",
       "sound": "Low tonal bed, restrained granular ticks, subtle rise into the first cut.",
       "science": "Frame the film's central distinction: learned statistical patterns are not human-like understanding."
     },
     {
-      "time": "00:08–00:18", "frames": [240, 539], "beat": "Data / modalities",
-      "visual": "Language, image patches, audio waveforms and numerical arrays occupy four different visual textures in one shared field.",
-      "motion": "Parallax-like vertical drift and asynchronous signal motion; maintain a common directional flow toward machine-readable representation.",
+      "time": "00:08–00:18",
+      "frames": [
+        240,
+        539
+      ],
+      "beat": "Data / modalities",
+      "visual": "A full-frame macro photograph of a semiconductor wafer anchors the scene. Four editorial callouts identify language, images, sound and numbers without enclosing them in cards.",
+      "motion": "Slow macro push across the wafer; labels enter sequentially and connect to the material with fine leader lines.",
       "sound": "Fine texture changes by modality; no literal keyboard or stock-tech clichés.",
       "science": "Examples can be text, images, audio, and numerical measurements; data preparation and representation depend on the task."
     },
     {
-      "time": "00:18–00:23", "frames": [540, 689], "beat": "Representation",
-      "visual": "Raw modality patterns transform into tokens, patches and structured feature-like elements that travel through depth.",
-      "motion": "A left-to-right transformation with layered depth and a travelling light pulse.",
+      "time": "00:18–00:23",
+      "frames": [
+        540,
+        689
+      ],
+      "beat": "Representation",
+      "visual": "Wafer texture falls into shadow while luminous token/patch/feature fragments travel through a volumetric field, making representation the visual subject.",
+      "motion": "Layered fragments travel left-to-right at different depths; a narrow light sweep marks the conversion.",
       "sound": "Soft granular transition and a focused transient at the representation hand-off.",
       "science": "Avoid implying all AI systems use one universal encoding; these are illustrative representations."
     },
     {
-      "time": "00:23–00:30", "frames": [690, 899], "beat": "Network / training",
+      "time": "00:23–00:30",
+      "frames": [
+        690,
+        899
+      ],
+      "beat": "Network / training",
       "visual": "A neural network fills the frame. Connections illuminate, signals propagate, and parameter labels anchor the abstract mechanism.",
       "motion": "Pulses travel across connections; selected edges change emphasis to imply updates over repeated examples.",
       "sound": "Subtle rhythmic pulses that build without becoming a game-like interface.",
       "science": "Training adjusts model parameters using data and an optimization procedure; the network graphic is conceptual, not a literal map of a deployed model."
     },
     {
-      "time": "00:30–00:35", "frames": [900, 1049], "beat": "Optimization loop",
+      "time": "00:30–00:35",
+      "frames": [
+        900,
+        1049
+      ],
+      "beat": "Optimization loop",
       "visual": "Prediction, comparison, error calculation and parameter adjustment form a repeated loop.",
       "motion": "A travelling highlight cycles through the four stages; emphasize iteration rather than a one-pass pipeline.",
       "sound": "Four restrained rhythmic accents; loop closes seamlessly.",
       "science": "For supervised learning, predictions can be compared with targets and a loss signal can guide parameter updates; not every training method uses this exact target-based loop."
     },
     {
-      "time": "00:35–00:40", "frames": [1050, 1199], "beat": "Inference / prompt",
+      "time": "00:35–00:40",
+      "frames": [
+        1050,
+        1199
+      ],
+      "beat": "Inference / prompt",
       "visual": "A new prompt enters a trained model. The training context recedes; the learned parameters remain as the active mechanism.",
       "motion": "Prompt travels into the model; camera shifts from input plane to model interior.",
       "sound": "Brief tonal reset separates training from use.",
       "science": "Inference uses learned parameters to compute an output; it is distinct from updating parameters during training."
     },
     {
-      "time": "00:40–00:45", "frames": [1200, 1349], "beat": "Next-token selection",
+      "time": "00:40–00:45",
+      "frames": [
+        1200,
+        1349
+      ],
+      "beat": "Next-token selection",
       "visual": "Candidate continuations appear as ranked illustrative scores, with the leading candidate emphasized.",
       "motion": "Bars resolve sequentially; avoid presenting the values as calibrated confidence or factual certainty.",
       "sound": "Small rising ticks resolve on the selected continuation.",
       "science": "For autoregressive language models, next-token distributions help generate text one token at a time; this is one model family, not all AI."
     },
     {
-      "time": "00:45–00:53", "frames": [1350, 1589], "beat": "Applications",
-      "visual": "Three distinct visual studies: scientific signal analysis, adaptive educational support, and a robot perceiving and acting in an environment.",
-      "motion": "Motivated visual match-cuts between studies; each application gets its own visual grammar.",
+      "time": "00:45–00:53",
+      "frames": [
+        1350,
+        1589
+      ],
+      "beat": "Applications",
+      "visual": "Three photographic visual studies cut full-frame: MRI research image, semiconductor/vision detail, and industrial robot arm. Each receives a restrained evidence-style caption.",
+      "motion": "Three motivated match cuts with distinct slow camera crops; no equal-card dashboard.",
       "sound": "Three restrained scene-specific textures over a continuous score.",
       "science": "Applications support human workflows; avoid implying autonomous diagnosis, guaranteed learning gains, or unrestricted robotic capability."
     },
     {
-      "time": "00:53–00:58", "frames": [1590, 1739], "beat": "Limits / evaluation",
+      "time": "00:53–00:58",
+      "frames": [
+        1590,
+        1739
+      ],
+      "beat": "Limits / evaluation",
       "visual": "A fluent-sounding output is set against source, context and verification checks.",
       "motion": "A visual emphasis line resolves; evidence checks appear as an evaluation process, not decorative UI.",
       "sound": "Music opens space; remove busy effects so the caution lands clearly.",
       "science": "Plausible generated output can be wrong; verification should be proportional to consequence and domain."
     },
     {
-      "time": "00:58–01:00", "frames": [1740, 1799], "beat": "Close / human judgment",
+      "time": "00:58–01:00",
+      "frames": [
+        1740,
+        1799
+      ],
+      "beat": "Close / human judgment",
       "visual": "The visual field quiets. The closing thesis resolves in two deliberate lines with generous negative space.",
       "motion": "Slow final reveal; hold the final frame cleanly.",
       "sound": "Resolve the score without an abrupt cutoff.",
       "science": "Close on the complementary roles of machine pattern processing and human evaluation."
     }
   ],
-  "finish": "Preserve legibility and contrast. Prefer motivated transitions and visual continuity over repeated title-card compositions. Grain, scan texture and vignette remain subtle and must not obscure fine scientific detail.",
+  "finish": "Photo-led documentary look with restrained teal/amber grade, subtle grain, soft halation, motivated camera movement, and sparse typography. Every sourced plate must retain creator, source URL, and license metadata in visual-assets/credits.json.",
   "science": [
     "Training updates parameters; inference uses the trained parameters to produce outputs.",
     "Illustrative network diagrams are conceptual, not literal architecture diagrams.",
