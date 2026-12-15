@@ -1,0 +1,458 @@
+{
+  "version": "1.0",
+  "project_id": "ai-works-explainer",
+  "pipeline_type": "animated-explainer",
+  "stage": "proposal",
+  "status": "awaiting_human",
+  "timestamp": "2026-12-14T20:41:33.769962+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "proposal_packet": {
+      "version": "1.0",
+      "concept_options": [
+        {
+          "id": "c1",
+          "title": "Inside the Machine",
+          "hook": "An AI doesn't think its way to an answer. So how does it learn?",
+          "narrative_structure": "journey",
+          "visual_approach": "An editorial motion-graphics journey from raw data through a learning network to inference and practical applications.",
+          "suggested_playbook": "clean-professional",
+          "target_audience": "General audience curious about how AI works",
+          "target_platform": "generic",
+          "target_duration_seconds": 60,
+          "key_points": [
+            "AI models learn statistical patterns from examples.",
+            "Training adjusts internal parameters.",
+            "Inference uses learned patterns to generate outputs.",
+            "AI predictions can be wrong."
+          ],
+          "core_message": "AI learns patterns from data; its outputs are predictions, not guaranteed truth.",
+          "cta": "Stay curious and question AI-generated answers.",
+          "tone": "Clear, credible, scientific and accessible",
+          "grounded_in": [
+            "Google Machine Learning Crash Course: neural-network training",
+            "Nature 2026: LLM accuracy and hallucination research",
+            "NIST Generative AI Profile: confabulation"
+          ],
+          "why_this_works": "Connects the basic training/inference process to the important limitation that pattern-based outputs are not guaranteed to be true."
+        },
+        {
+          "id": "c2",
+          "title": "The Prediction Machine",
+          "hook": "What if an AI's answer is really a prediction?",
+          "narrative_structure": "myth_busting",
+          "visual_approach": "Contrast human-like assumptions with a visual explanation of statistical pattern recognition and next-token prediction.",
+          "suggested_playbook": "minimalist-diagram",
+          "target_audience": "Viewers who use AI assistants but misunderstand their operation",
+          "target_platform": "generic",
+          "target_duration_seconds": 60,
+          "key_points": [
+            "AI output is generated from learned patterns.",
+            "Prediction is not the same as understanding or verification.",
+            "Confident outputs can still contain errors."
+          ],
+          "core_message": "A fluent answer is not necessarily a correct answer.",
+          "cta": "Verify important AI-generated claims.",
+          "tone": "Investigative, accessible and cautionary",
+          "grounded_in": [
+            "Nature 2026: Evaluating large language models for accuracy incentivizes hallucinations",
+            "NIST Generative AI Profile"
+          ],
+          "why_this_works": "Makes the distinction between prediction and truth the central teaching point, grounded in current hallucination research."
+        },
+        {
+          "id": "c3",
+          "title": "From Data to Decisions",
+          "hook": "How does a pile of examples become a useful AI tool?",
+          "narrative_structure": "tutorial",
+          "visual_approach": "A step-by-step visual pipeline showing examples, training, model parameters, inference and applications.",
+          "suggested_playbook": "flat-motion-graphics",
+          "target_audience": "Students and beginners learning AI fundamentals",
+          "target_platform": "generic",
+          "target_duration_seconds": 60,
+          "key_points": [
+            "Training data provides examples.",
+            "A model adjusts parameters during training.",
+            "Inference applies learned patterns to new inputs."
+          ],
+          "core_message": "AI systems transform examples into models that process new inputs.",
+          "cta": "Explore the fundamentals of machine learning.",
+          "tone": "Educational, structured and practical",
+          "grounded_in": [
+            "Google Machine Learning Crash Course",
+            "Attention Is All You Need"
+          ],
+          "why_this_works": "A straightforward teaching sequence makes the underlying process easier to follow for beginners."
+        }
+      ],
+      "selected_concept": {
+        "concept_id": "c1",
+        "rationale": "User-approved Concept A: Inside the Machine."
+      },
+      "production_plan": {
+        "pipeline": "animated-explainer",
+        "playbook": "clean-professional",
+        "stages": [
+          {
+            "stage": "research",
+            "tools": [
+              {
+                "tool_name": "web research",
+                "role": "Research and source verification",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "Use the completed research brief and its cited sources."
+          },
+          {
+            "stage": "script",
+            "tools": [
+              {
+                "tool_name": "script artifact",
+                "role": "Narration and timing",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "Persist the approved six-part narration and performance cues."
+          },
+          {
+            "stage": "assets",
+            "tools": [
+              {
+                "tool_name": "Piper TTS",
+                "role": "Potential local narration",
+                "provider": "local",
+                "available": false,
+                "estimated_cost_usd": 0,
+                "why_this_provider": "Installed package, but registry integration is not currently available."
+              },
+              {
+                "tool_name": "image_generation",
+                "role": "Generated imagery",
+                "available": false,
+                "estimated_cost_usd": 0
+              },
+              {
+                "tool_name": "character_animation",
+                "role": "Procedural visual elements if appropriate",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "Use locally authored graphics and procedural visuals where feasible. Verify narration capability before committing to voice assets.",
+            "fallback_if_unavailable": "Use a silent visual animatic with captions only if the user approves that delivery change."
+          },
+          {
+            "stage": "edit",
+            "tools": [
+              {
+                "tool_name": "video_post",
+                "role": "Timeline and edit preparation",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "Prepare the edit decisions and scene timing."
+          },
+          {
+            "stage": "compose",
+            "tools": [
+              {
+                "tool_name": "video_compose",
+                "role": "Custom Remotion composition",
+                "provider": "Remotion",
+                "available": true,
+                "estimated_cost_usd": 0
+              }
+            ],
+            "approach": "Build a project-local Atelier composition and render with Remotion."
+          }
+        ],
+        "quality_tradeoffs": [
+          {
+            "tradeoff": "Local procedural graphics versus unavailable image/video generation",
+            "recommendation": "Use custom motion graphics for this first version.",
+            "quality_impact": "Consistent visual design and no API cost, but less photorealistic imagery."
+          },
+          {
+            "tradeoff": "Narration versus caption-led delivery",
+            "recommendation": "Verify local TTS before choosing the final audio approach.",
+            "quality_impact": "Narration improves accessibility and pacing; captions-only changes the delivery experience."
+          }
+        ],
+        "alternative_paths": [
+          {
+            "description": "Zero-cost procedural graphics with narration only if local TTS is verified",
+            "total_cost_usd": 0,
+            "quality_level": "free",
+            "what_changes": "No paid image, video, music or voice-generation services."
+          },
+          {
+            "description": "Caption-led silent animatic",
+            "total_cost_usd": 0,
+            "quality_level": "budget",
+            "what_changes": "Requires explicit approval because it changes the narration-led delivery."
+          }
+        ],
+        "delivery_promise": {
+          "promise_type": "data_explainer",
+          "motion_required": true,
+          "source_required": false,
+          "tone_mode": "educational",
+          "quality_floor": "presentable",
+          "approved_fallback": null
+        },
+        "renderer_family": "explainer-data",
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "art_direction": "Inside the Machine: warm ivory, graphite, muted teal and restrained amber; editorial sans-serif paired with technical mono; measured motion; connected-node network reserved for the learning climax. Avoid AI-purple gradients, robot clich\u00e9s and decorative dashboards.",
+        "taste_profile": {
+          "design_read": "A precise, accessible scientific explainer that makes an abstract computational process tangible without futuristic hype.",
+          "visual_variance": 5,
+          "motion_intensity": 4,
+          "information_density": 5,
+          "palette_discipline": "Warm ivory, graphite, muted teal and restrained amber.",
+          "layout_variation": "Alternate typography, spatial data flow, network visualization, branching diagram and application vignettes.",
+          "reference_strategy": "Use the research brief and original project-local visual compositions; no unlicensed stock imagery.",
+          "anti_patterns": [
+            "Generic AI-purple gradients",
+            "Robot clich\u00e9s",
+            "Decorative dashboards",
+            "Repeated stock transitions",
+            "Text-heavy slides"
+          ],
+          "quality_gates": [
+            "Distinct primary visual subject per scene",
+            "Legible typography",
+            "Scientific accuracy",
+            "No duplicated captions and headline text"
+          ]
+        },
+        "music_source": {
+          "source_type": "none",
+          "mood_direction": "No music selected; revisit after a royalty-free track is reviewed."
+        },
+        "voice_selection": {
+          "provider": "pending-local-verification",
+          "voice_id": "not-selected",
+          "rationale": "Piper is installed but its OpenMontage registry integration is currently unavailable.",
+          "estimated_cost_usd": 0,
+          "delivery_style": "Measured, clear, warm educational narration.",
+          "pacing_policy": "Conversational pace with short pauses at conceptual transitions.",
+          "sample_approval_required": true
+        },
+        "decision_log_ref": "/workspaces/OpenMontage/projects/ai-works-explainer/decision_log.json"
+      },
+      "cost_estimate": {
+        "total_estimated_usd": 0,
+        "line_items": [
+          {
+            "tool": "Local OpenMontage tools",
+            "operation": "Research, procedural graphics and Remotion composition",
+            "estimated_usd": 0,
+            "notes": "No paid API calls included."
+          },
+          {
+            "tool": "TTS",
+            "operation": "Narration generation",
+            "estimated_usd": 0,
+            "notes": "Not yet available; must be verified before asset production."
+          },
+          {
+            "tool": "Music",
+            "operation": "Background music",
+            "estimated_usd": 0,
+            "notes": "No track selected."
+          }
+        ],
+        "budget_cap_usd": 2,
+        "budget_verdict": "within_budget",
+        "savings_options": [
+          "Continue with local tools only.",
+          "Do not enable paid providers without explicit approval."
+        ]
+      },
+      "approval": {
+        "status": "pending",
+        "user_notes": "Concept A, script and Remotion were previously approved. This complete production plan still requires review, particularly narration availability and the proposed visual fallback."
+      },
+      "metadata": {
+        "project_id": "ai-works-explainer",
+        "duration_seconds": 60,
+        "resolution": "1920x1080",
+        "aspect_ratio": "16:9",
+        "fps": 30
+      }
+    },
+    "decision_log": {
+      "version": "1.0",
+      "project_id": "ai-works-explainer",
+      "decisions": [
+        {
+          "decision_id": "d-001",
+          "stage": "proposal",
+          "category": "concept_selection",
+          "subject": "Explainer concept",
+          "options_considered": [
+            {
+              "option_id": "c1",
+              "label": "Inside the Machine",
+              "score": 0.95,
+              "reason": "Selected by user; balances process explanation and limitations."
+            },
+            {
+              "option_id": "c2",
+              "label": "The Prediction Machine",
+              "score": 0.86,
+              "reason": "Strong critical-thinking angle, but narrower scope."
+            },
+            {
+              "option_id": "c3",
+              "label": "From Data to Decisions",
+              "score": 0.82,
+              "reason": "Clear tutorial structure, but less distinctive."
+            }
+          ],
+          "selected": "c1",
+          "reason": "User explicitly approved Concept A, Inside the Machine.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-002",
+          "stage": "proposal",
+          "category": "render_runtime_selection",
+          "subject": "Video render runtime",
+          "options_considered": [
+            {
+              "option_id": "remotion",
+              "label": "Remotion",
+              "score": 0.95,
+              "reason": "Available; supports project-local React compositions and precise timeline control."
+            },
+            {
+              "option_id": "hyperframes",
+              "label": "HyperFrames",
+              "score": 0.88,
+              "reason": "Available; capable HTML/GSAP-based alternative, but not selected."
+            }
+          ],
+          "selected": "remotion",
+          "reason": "User explicitly selected Remotion.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.98
+        },
+        {
+          "decision_id": "d-003",
+          "stage": "proposal",
+          "category": "composition_mode",
+          "subject": "Composition authoring mode",
+          "options_considered": [
+            {
+              "option_id": "atelier",
+              "label": "Atelier",
+              "score": 0.95,
+              "reason": "Custom project-local compositions; appropriate for a distinctive explainer."
+            },
+            {
+              "option_id": "templated",
+              "label": "Templated",
+              "score": 0.65,
+              "reason": "Faster, but relies on reusable stock compositions."
+            }
+          ],
+          "selected": "atelier",
+          "reason": "Atelier was proposed and accepted as the creative direction.",
+          "user_visible": true,
+          "user_approved": true,
+          "confidence": 0.9
+        },
+        {
+          "decision_id": "d-004",
+          "stage": "proposal",
+          "category": "playbook_selection",
+          "subject": "Visual style",
+          "options_considered": [
+            {
+              "option_id": "clean-professional",
+              "label": "Clean Professional",
+              "score": 0.91,
+              "reason": "Supports editorial, research-led visual communication."
+            },
+            {
+              "option_id": "flat-motion-graphics",
+              "label": "Flat Motion Graphics",
+              "score": 0.84,
+              "reason": "Good alternative for more illustrative motion."
+            }
+          ],
+          "selected": "clean-professional",
+          "reason": "Best fit for a credible scientific explainer.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.86
+        },
+        {
+          "decision_id": "d-005",
+          "stage": "proposal",
+          "category": "music_source",
+          "subject": "Background music",
+          "options_considered": [
+            {
+              "option_id": "none",
+              "label": "No music initially",
+              "score": 0.9,
+              "reason": "No music-generation provider is available; avoids unapproved external costs."
+            },
+            {
+              "option_id": "pixabay",
+              "label": "Pixabay music search",
+              "score": 0.78,
+              "reason": "Search tool is available, but a track has not yet been selected or licensed."
+            }
+          ],
+          "selected": "none",
+          "reason": "Keep initial production free of unverified music dependencies.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.88
+        },
+        {
+          "decision_id": "d-006",
+          "stage": "proposal",
+          "category": "voice_selection",
+          "subject": "Narration provider",
+          "options_considered": [
+            {
+              "option_id": "pending-local",
+              "label": "Local Piper, pending verification",
+              "score": 0.7,
+              "reason": "Installed, but registry currently reports no available TTS provider."
+            },
+            {
+              "option_id": "cloud-tts",
+              "label": "Cloud TTS",
+              "score": 0.3,
+              "reason": "No configured provider or approved paid usage."
+            }
+          ],
+          "selected": "pending-local",
+          "reason": "Verify local Piper integration before committing to narration generation; no batch generation authorized.",
+          "user_visible": true,
+          "user_approved": false,
+          "confidence": 0.6
+        }
+      ]
+    }
+  },
+  "style_playbook": "clean-professional",
+  "metadata": {
+    "note": "Awaiting user review of complete production proposal."
+  }
+}

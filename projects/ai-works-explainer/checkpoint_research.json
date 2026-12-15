@@ -1,0 +1,224 @@
+{
+  "version": "1.0",
+  "project_id": "ai-works-explainer",
+  "pipeline_type": "animated-explainer",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-12-14T20:11:35.671411+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "How Artificial Intelligence Works",
+      "research_date": "2026-12-15",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "The 2026 AI Index Report",
+            "source": "Stanford HAI",
+            "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+            "angle": "AI adoption, capabilities and societal impact",
+            "what_it_covers": "Current AI development, adoption, technical performance and economic impact.",
+            "what_it_misses": "A short, visual explanation of the basic mechanics of AI."
+          },
+          {
+            "title": "The Global Economic Survey on AI",
+            "source": "OECD",
+            "url": "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html",
+            "angle": "Global AI adoption and everyday use",
+            "what_it_covers": "How people across countries use generative AI, including workplace use.",
+            "what_it_misses": "A beginner-friendly explanation of how AI systems learn and generate outputs."
+          },
+          {
+            "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+            "source": "Nature",
+            "url": "https://www.nature.com/articles/s41586-026-10549-w",
+            "angle": "Why AI can produce convincing but incorrect answers",
+            "what_it_covers": "Research into next-token prediction, evaluation incentives and hallucinations.",
+            "what_it_misses": "A simple end-to-end visual introduction to AI."
+          }
+        ],
+        "saturated_angles": [
+          "AI is changing the world",
+          "AI will replace every job",
+          "A generic introduction to ChatGPT"
+        ],
+        "underserved_gaps": [
+          "A clear visual journey from training data to a model learning patterns and generating a prediction.",
+          "An explanation that distinguishes training from inference.",
+          "A balanced explanation of why AI can be useful while still making mistakes."
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "Generative AI reached approximately 53% population-level adoption within three years, faster than the early adoption trajectories of the personal computer and internet.",
+          "source_name": "Stanford HAI, AI Index Report 2026",
+          "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "credibility": "primary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "Opening context showing why understanding AI matters."
+        },
+        {
+          "claim": "The Stanford AI Index 2026 reports organizational AI adoption at 88%.",
+          "source_name": "Stanford HAI, AI Index Report 2026",
+          "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "A concise statistic illustrating how widely organizations are adopting AI."
+        },
+        {
+          "claim": "The OECD Global Economic Survey on AI draws on responses from more than 70,000 individuals across 62 countries.",
+          "source_name": "OECD, Global Economic Survey on AI, December 2026",
+          "source_url": "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "A visual map or scale graphic showing the global reach of AI research."
+        },
+        {
+          "claim": "The OECD survey reports widespread occasional generative AI use, while daily workplace use remains much lower.",
+          "source_name": "OECD, Global Economic Survey on AI, December 2026",
+          "source_url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+          "credibility": "primary_source",
+          "surprise_factor": "counterintuitive",
+          "usable_as": "A contrast between trying AI and deeply integrating it into work."
+        },
+        {
+          "claim": "Research published in Nature in 2026 explains how next-token prediction and accuracy-based evaluations can encourage language models to produce plausible but incorrect answers.",
+          "source_name": "Nature, 2026",
+          "source_url": "https://www.nature.com/articles/s41586-026-10549-w",
+          "credibility": "primary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "Explaining why AI predictions are not guaranteed to be true."
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "How does AI learn from data?",
+          "Does AI actually understand what it says?",
+          "What is a neural network?",
+          "Why does AI sometimes make mistakes or hallucinate?",
+          "What is the difference between training an AI model and using it?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "AI thinks and understands exactly like a human.",
+            "reality": "AI systems learn statistical patterns from data. Their capabilities and limitations differ from human understanding."
+          },
+          {
+            "myth": "AI always gives correct answers because it has learned from huge amounts of data.",
+            "reality": "AI outputs can be plausible but incorrect. Models need evaluation, verification and appropriate safeguards."
+          },
+          {
+            "myth": "AI learns everything while answering a user's question.",
+            "reality": "Training and inference are distinct processes. Most deployed models generate responses using parameters learned during prior training."
+          }
+        ],
+        "knowledge_level": "General audience with little or no technical background.",
+        "pain_points": [
+          "Technical explanations use too much jargon.",
+          "People confuse AI training with AI inference.",
+          "Neural networks are difficult to picture.",
+          "People may mistake confident AI output for verified facts."
+        ]
+      },
+      "angles_discovered": [
+        {
+          "name": "From Data to Decisions",
+          "hook": "AI doesn't start by knowing the answer. It learns patterns from examples.",
+          "type": "evergreen",
+          "why_now": "The rapid spread of AI makes a clear explanation of its underlying process increasingly useful.",
+          "grounded_in": [
+            "Stanford AI Index 2026",
+            "Google Machine Learning Crash Course"
+          ]
+        },
+        {
+          "name": "Inside the Prediction Machine",
+          "hook": "Every AI answer begins with a process of estimating what comes next.",
+          "type": "narrative",
+          "why_now": "Modern generative AI tools are widely used, but their generation process is often misunderstood.",
+          "grounded_in": [
+            "Nature 2026 research on language-model prediction",
+            "Attention Is All You Need"
+          ]
+        },
+        {
+          "name": "Why AI Gets Things Wrong",
+          "hook": "An answer can sound convincing and still be completely wrong.",
+          "type": "contrarian",
+          "why_now": "Recent peer-reviewed research examines how training objectives and evaluation incentives contribute to hallucinations.",
+          "grounded_in": [
+            "Nature 2026 hallucination research",
+            "NIST Generative AI Profile"
+          ]
+        },
+        {
+          "name": "The Journey of an AI Model",
+          "hook": "Follow one piece of information as it becomes a prediction.",
+          "type": "data_driven",
+          "why_now": "A process-led visual explanation can make abstract concepts easier to understand.",
+          "grounded_in": [
+            "Google Machine Learning Crash Course",
+            "Attention Is All You Need"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "The 2026 AI Index Report",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "used_for": "AI adoption and current landscape statistics."
+        },
+        {
+          "title": "The Global Economic Survey on AI",
+          "url": "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html",
+          "used_for": "International AI adoption and usage data."
+        },
+        {
+          "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+          "url": "https://www.nature.com/articles/s41586-026-10549-w",
+          "used_for": "Peer-reviewed research on next-token prediction and hallucinations."
+        },
+        {
+          "title": "Machine Learning Crash Course",
+          "url": "https://developers.google.com/machine-learning/crash-course",
+          "used_for": "Foundational explanations of machine learning and neural networks."
+        },
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "used_for": "Original Transformer architecture research."
+        },
+        {
+          "title": "Artificial Intelligence Risk Management Framework: Generative AI Profile",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+          "used_for": "Definitions and risk context for generative AI and confabulation."
+        }
+      ],
+      "research_summary": "AI systems learn patterns from data and use learned model parameters to generate predictions or outputs. Neural networks are one important family of models. Generative AI adoption is widespread, but model outputs are not automatically factual. The explainer should show the journey from data through learning and inference to real-world uses, while communicating limitations clearly.",
+      "metadata": {
+        "audience_questions_note": "These are synthesized beginner questions, not quotations or verified counts from forum discussions.",
+        "research_limitations": [
+          "The content landscape uses institutional and research explainers, not a verified ranking of competing videos.",
+          "Audience questions are synthesized rather than attributed to individual forum posts.",
+          "The NIST reference is foundational but dates from 2024."
+        ],
+        "production_duration_seconds": 60,
+        "target_format": "1920x1080",
+        "aspect_ratio": "16:9",
+        "visual_direction": "Modern, clean, research-led motion graphics"
+      }
+    }
+  },
+  "review": {
+    "decision": "PASS_WITH_WARNINGS",
+    "findings": [
+      "Research includes institutional and peer-reviewed sources.",
+      "Audience questions are synthesized beginner questions, not verified forum quotations.",
+      "The content landscape is not a ranked competitor-video analysis.",
+      "The NIST reference is older foundational material."
+    ]
+  }
+}

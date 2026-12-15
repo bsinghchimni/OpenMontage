@@ -116,3 +116,14 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# Track the AI explainer project while keeping other generated projects ignored
+!projects/ai-works-explainer/
+!projects/ai-works-explainer/**
+projects/ai-works-explainer/renders/
+
+# Allow the AI explainer project to be tracked
+!projects/
+!projects/ai-works-explainer/
+!projects/ai-works-explainer/**
+projects/ai-works-explainer/renders/

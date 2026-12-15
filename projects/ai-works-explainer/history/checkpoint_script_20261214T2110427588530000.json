@@ -1,0 +1,125 @@
+{
+  "version": "1.0",
+  "project_id": "ai-works-explainer",
+  "pipeline_type": "animated-explainer",
+  "stage": "script",
+  "status": "awaiting_human",
+  "timestamp": "2026-12-14T21:10:42.758853+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "How Artificial Intelligence Works",
+      "total_duration_seconds": 60,
+      "voice_performance": {
+        "performance_intent": "Clear, accessible scientific explanation for a general audience.",
+        "pacing_profile": "technical",
+        "energy_curve": "Curious opening, focused explanation, reflective close.",
+        "pause_policy": "Brief pauses between major ideas.",
+        "sample_section_id": "s1",
+        "provider_notes": {
+          "tts_status": "Not configured",
+          "sample_policy": "Approve voice sample before full narration.",
+          "voice_preference": "Clear, neutral voice"
+        }
+      },
+      "sections": [
+        {
+          "id": "s1",
+          "text": "An AI doesn't think its way to an answer. It learns patterns from examples. But how does that actually happen?",
+          "start_seconds": 0,
+          "end_seconds": 8,
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Question assembles from scattered characters.",
+              "timestamp_seconds": 2
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "text": "It starts with data: words, images, sounds, and numbers. These examples become information a computer can process.",
+          "start_seconds": 8,
+          "end_seconds": 18,
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Words, image symbols, sound waves and numbers converge.",
+              "timestamp_seconds": 12
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "During training, a neural network adjusts millions of internal parameters. Step by step, it learns patterns that help it process new information.",
+          "start_seconds": 18,
+          "end_seconds": 30,
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Neural network nodes connect and strengthen.",
+              "timestamp_seconds": 23
+            },
+            {
+              "type": "animation",
+              "description": "Connections illuminate progressively.",
+              "timestamp_seconds": 28
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "When you give it a prompt, the trained model uses those learned patterns to generate an output. This is called inference.",
+          "start_seconds": 30,
+          "end_seconds": 42,
+          "enhancement_cues": [
+            {
+              "type": "diagram",
+              "description": "Prompt travels through a model and branches into possible outputs.",
+              "timestamp_seconds": 35
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "text": "That process powers tools for medical research, educational assistants, robotics, translation, and much more.",
+          "start_seconds": 42,
+          "end_seconds": 53,
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Vignettes show medical research, education and robotics.",
+              "timestamp_seconds": 47
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "text": "But a prediction isn't always correct. AI is powerful pattern recognition\u2014not a guarantee of truth.",
+          "start_seconds": 53,
+          "end_seconds": 60,
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Network resolves into the closing message.",
+              "timestamp_seconds": 56
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "status": "pending_human_review",
+    "schema_validation": "passed",
+    "notes": "Six-section, 60-second AI explainer script."
+  },
+  "metadata": {
+    "renderer": "remotion",
+    "composition_mode": "atelier",
+    "duration_seconds": 60
+  }
+}

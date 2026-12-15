@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "project_id": "ai-works-explainer",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Explainer concept",
+      "options_considered": [
+        {
+          "option_id": "c1",
+          "label": "Inside the Machine",
+          "score": 0.95,
+          "reason": "Selected by user; balances process explanation and limitations."
+        },
+        {
+          "option_id": "c2",
+          "label": "The Prediction Machine",
+          "score": 0.86,
+          "reason": "Strong critical-thinking angle, but narrower scope."
+        },
+        {
+          "option_id": "c3",
+          "label": "From Data to Decisions",
+          "score": 0.82,
+          "reason": "Clear tutorial structure, but less distinctive."
+        }
+      ],
+      "selected": "c1",
+      "reason": "User explicitly approved Concept A, Inside the Machine.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.98
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Video render runtime",
+      "options_considered": [
+        {
+          "option_id": "remotion",
+          "label": "Remotion",
+          "score": 0.95,
+          "reason": "Available; supports project-local React compositions and precise timeline control."
+        },
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames",
+          "score": 0.88,
+          "reason": "Available; capable HTML/GSAP-based alternative, but not selected."
+        }
+      ],
+      "selected": "remotion",
+      "reason": "User explicitly selected Remotion.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.98
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Composition authoring mode",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Atelier",
+          "score": 0.95,
+          "reason": "Custom project-local compositions; appropriate for a distinctive explainer."
+        },
+        {
+          "option_id": "templated",
+          "label": "Templated",
+          "score": 0.65,
+          "reason": "Faster, but relies on reusable stock compositions."
+        }
+      ],
+      "selected": "atelier",
+      "reason": "Atelier was proposed and accepted as the creative direction.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.9
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "playbook_selection",
+      "subject": "Visual style",
+      "options_considered": [
+        {
+          "option_id": "clean-professional",
+          "label": "Clean Professional",
+          "score": 0.91,
+          "reason": "Supports editorial, research-led visual communication."
+        },
+        {
+          "option_id": "flat-motion-graphics",
+          "label": "Flat Motion Graphics",
+          "score": 0.84,
+          "reason": "Good alternative for more illustrative motion."
+        }
+      ],
+      "selected": "clean-professional",
+      "reason": "Best fit for a credible scientific explainer.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.86
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Background music",
+      "options_considered": [
+        {
+          "option_id": "none",
+          "label": "No music initially",
+          "score": 0.9,
+          "reason": "No music-generation provider is available; avoids unapproved external costs."
+        },
+        {
+          "option_id": "pixabay",
+          "label": "Pixabay music search",
+          "score": 0.78,
+          "reason": "Search tool is available, but a track has not yet been selected or licensed."
+        }
+      ],
+      "selected": "none",
+      "reason": "Keep initial production free of unverified music dependencies.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.88
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration provider",
+      "options_considered": [
+        {
+          "option_id": "pending-local",
+          "label": "Local Piper, pending verification",
+          "score": 0.7,
+          "reason": "Installed, but registry currently reports no available TTS provider."
+        },
+        {
+          "option_id": "cloud-tts",
+          "label": "Cloud TTS",
+          "score": 0.3,
+          "reason": "No configured provider or approved paid usage."
+        }
+      ],
+      "selected": "pending-local",
+      "reason": "Verify local Piper integration before committing to narration generation; no batch generation authorized.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.6
+    }
+  ]
+}

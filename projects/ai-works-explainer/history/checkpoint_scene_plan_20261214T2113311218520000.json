@@ -1,0 +1,241 @@
+{
+  "version": "1.0",
+  "project_id": "ai-works-explainer",
+  "pipeline_type": "animated-explainer",
+  "stage": "scene_plan",
+  "status": "awaiting_human",
+  "timestamp": "2026-12-14T21:13:31.121852+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "Inside the Machine",
+      "scenes": [
+        {
+          "id": "scene_01_question",
+          "type": "text_card",
+          "description": "A precise editorial opening. Scattered characters gather and assemble into the question: How does artificial intelligence work?",
+          "start_seconds": 0,
+          "end_seconds": 8,
+          "script_section_id": "s1",
+          "framing": "Centered typography with generous negative space.",
+          "movement": "Characters drift inward and lock into a clean typographic composition.",
+          "transition_in": "Fade up from warm ivory.",
+          "transition_out": "Characters disperse into data particles.",
+          "overlay_notes": "Title: INSIDE THE MACHINE. Subtitle: How artificial intelligence works.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "high_key",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Create curiosity and establish a credible scientific visual language.",
+          "narrative_role": "establish_context",
+          "information_role": "Introduce the central question.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "editorial",
+            "minimal",
+            "precise",
+            "clean"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene_02_data",
+          "type": "animation",
+          "description": "Words, image symbols, sound-wave marks and numbers enter from different directions and organize into a coherent data field.",
+          "start_seconds": 8,
+          "end_seconds": 18,
+          "script_section_id": "s2",
+          "framing": "Wide graphic field with four distinct data groups.",
+          "movement": "Elements travel inward, align to a grid and converge toward a central processing field.",
+          "transition_in": "Data particles emerge from previous scene.",
+          "transition_out": "Structured data points extend into network nodes.",
+          "overlay_notes": "Labels: WORDS / IMAGES / SOUND / NUMBERS.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "deep",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Make the abstract concept of training data immediately understandable.",
+          "narrative_role": "introduce_subject",
+          "information_role": "AI systems learn from examples represented as data.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "geometric",
+            "ordered",
+            "editorial",
+            "clean"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene_03_learning",
+          "type": "diagram",
+          "description": "A custom neural network appears as connected nodes. Connections progressively strengthen and illuminate, showing how training adjusts internal parameters.",
+          "start_seconds": 18,
+          "end_seconds": 30,
+          "script_section_id": "s3",
+          "framing": "Large central network with clearly separated input, hidden and output layers.",
+          "movement": "Connections draw between nodes; selected links brighten and subtly thicken as learning progresses.",
+          "transition_in": "Data field transforms into network nodes.",
+          "transition_out": "Network compresses into a model block.",
+          "overlay_notes": "Labels: INPUT / HIDDEN LAYERS / OUTPUT. Emphasize LEARNING, not human-like thought.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "dolly_in",
+            "lens_mm": 50,
+            "lighting_key": "rim_lit",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Deliver the main explanatory visual and make model training tangible.",
+          "narrative_role": "deliver_payload",
+          "information_role": "Training adjusts internal parameters to recognize patterns.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "connected",
+            "technical",
+            "precise",
+            "luminous"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene_04_prediction",
+          "type": "diagram",
+          "description": "A user prompt enters a trained model. A clear processing path leads to several possible outputs, with one output resolving into focus.",
+          "start_seconds": 30,
+          "end_seconds": 42,
+          "script_section_id": "s4",
+          "framing": "Horizontal process diagram: prompt, model, generated output.",
+          "movement": "A signal travels through the model and branches into output possibilities.",
+          "transition_in": "Network compresses into a model block.",
+          "transition_out": "Output cards expand into application vignettes.",
+          "overlay_notes": "Labels: PROMPT \u2192 TRAINED MODEL \u2192 OUTPUT. Highlight INFERENCE.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "tracking_right",
+            "lens_mm": 35,
+            "lighting_key": "high_key",
+            "depth_of_field": "deep",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Distinguish training from inference using a simple visual sequence.",
+          "narrative_role": "deliver_payload",
+          "information_role": "A trained model uses learned patterns to produce an output.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "diagrammatic",
+            "structured",
+            "minimal",
+            "legible"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene_05_applications",
+          "type": "animation",
+          "description": "Three restrained graphic vignettes show AI supporting medical research, educational assistance and robotics. Each appears as a distinct visual panel.",
+          "start_seconds": 42,
+          "end_seconds": 53,
+          "script_section_id": "s5",
+          "framing": "Three balanced panels with one clear subject per panel.",
+          "movement": "Panels enter sequentially with subtle parallax and purposeful motion.",
+          "transition_in": "Generated output cards become application panels.",
+          "transition_out": "Panels retreat and their connecting lines form a final network.",
+          "overlay_notes": "Labels: MEDICAL RESEARCH / EDUCATION / ROBOTICS. Avoid implying autonomous diagnosis or guaranteed outcomes.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "pan_left",
+            "lens_mm": 35,
+            "lighting_key": "natural",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "Connect the technical explanation to recognizable real-world uses.",
+          "narrative_role": "evidence",
+          "information_role": "AI supports a range of practical applications.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "editorial",
+            "human_centered",
+            "restrained",
+            "clean"
+          ],
+          "required_assets": []
+        },
+        {
+          "id": "scene_06_reality",
+          "type": "text_card",
+          "description": "The network resolves into a calm final composition. A subtle uncertainty marker appears before the final statement about the limits of prediction.",
+          "start_seconds": 53,
+          "end_seconds": 60,
+          "script_section_id": "s6",
+          "framing": "Centered closing statement with a small network motif.",
+          "movement": "Network lines soften and settle; final message fades into focus.",
+          "transition_in": "Application panels dissolve into connected points.",
+          "transition_out": "Slow fade to warm ivory.",
+          "overlay_notes": "Final message: AI IS POWERFUL PATTERN RECOGNITION \u2014 NOT A GUARANTEE OF TRUTH.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lens_mm": 50,
+            "lighting_key": "high_key",
+            "depth_of_field": "deep",
+            "color_temperature": "warm"
+          },
+          "shot_intent": "End with a scientifically responsible qualification rather than hype.",
+          "narrative_role": "resolution",
+          "information_role": "AI predictions can be wrong; outputs require judgment.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "quiet",
+            "editorial",
+            "minimal",
+            "considered"
+          ],
+          "required_assets": []
+        }
+      ],
+      "metadata": {
+        "project_id": "ai-works-explainer",
+        "duration_seconds": 60,
+        "resolution": "1920x1080",
+        "aspect_ratio": "16:9",
+        "renderer": "remotion",
+        "composition_mode": "atelier",
+        "palette": [
+          "warm ivory",
+          "graphite",
+          "muted teal",
+          "restrained amber"
+        ],
+        "visual_variance": 5,
+        "motion_intensity": 4,
+        "information_density": 5,
+        "asset_strategy": "Native vector and React motion graphics."
+      }
+    }
+  },
+  "review": {
+    "status": "pending_human_review",
+    "schema_validation": "passed",
+    "timing_validation": "passed",
+    "scene_type_diversity": "passed",
+    "notes": "Six-scene storyboard for the 60-second Inside the Machine explainer."
+  },
+  "metadata": {
+    "renderer": "remotion",
+    "composition_mode": "atelier",
+    "duration_seconds": 60
+  }
+}

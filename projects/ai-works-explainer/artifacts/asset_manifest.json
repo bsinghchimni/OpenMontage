@@ -1,0 +1,137 @@
+{
+  "version": "1.0",
+  "assets": [
+    {
+      "id": "scene_01_question_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_01_question",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_01_question_review_still",
+      "type": "image",
+      "path": "snapshots/scene_01_question.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_01_question",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    },
+    {
+      "id": "scene_02_data_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_02_data",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_02_data_review_still",
+      "type": "image",
+      "path": "snapshots/scene_02_data.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_02_data",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    },
+    {
+      "id": "scene_03_learning_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_03_learning",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_03_learning_review_still",
+      "type": "image",
+      "path": "snapshots/scene_03_learning.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_03_learning",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    },
+    {
+      "id": "scene_04_prediction_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_04_prediction",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_04_prediction_review_still",
+      "type": "image",
+      "path": "snapshots/scene_04_inference.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_04_prediction",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    },
+    {
+      "id": "scene_05_applications_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_05_applications",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_05_applications_review_still",
+      "type": "image",
+      "path": "snapshots/scene_05_applications.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_05_applications",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    },
+    {
+      "id": "scene_06_reality_animation",
+      "type": "animation",
+      "path": "Composition.tsx",
+      "source_tool": "native_remotion",
+      "scene_id": "scene_06_reality",
+      "format": "tsx",
+      "generation_summary": "Native Remotion scene in the approved Atelier composition."
+    },
+    {
+      "id": "scene_06_reality_review_still",
+      "type": "image",
+      "path": "snapshots/scene_06_conclusion.png",
+      "source_tool": "remotion_still_render",
+      "scene_id": "scene_06_reality",
+      "resolution": "960x540",
+      "format": "png",
+      "generation_summary": "Scene review still rendered locally from the Remotion composition."
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "metadata": {
+    "project_id": "ai-works-explainer",
+    "composition": "InsideTheMachine",
+    "renderer": "Remotion",
+    "duration_seconds": 60,
+    "resolution": "1920x1080",
+    "scene_count": 6,
+    "storyboard_filmstrip": "artifacts/storyboard_filmstrip.png",
+    "storyboard_review": "User inspected all six scenes and confirmed they are okay.",
+    "audio_decision": {
+      "mode": "visual_only",
+      "narration": "intentionally omitted with user approval",
+      "music": "intentionally omitted with user approval"
+    },
+    "captions": "Embedded in Composition.tsx; exact approved-script copy and timing remain for edit-stage verification.",
+    "spend": "No paid generation services used. Local compute cost is not monetized."
+  }
+}

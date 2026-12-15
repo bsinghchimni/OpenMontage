@@ -1,0 +1,148 @@
+{
+  "version": "1.0",
+  "cuts": [
+    {
+      "id": "cut_scene_01_question",
+      "source": "scene_01_question_animation",
+      "in_seconds": 0,
+      "out_seconds": 8,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "A precise editorial opening. Scattered characters gather and assemble into the question: How does artificial intelligence work?"
+    },
+    {
+      "id": "cut_scene_02_data",
+      "source": "scene_02_data_animation",
+      "in_seconds": 8,
+      "out_seconds": 18,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "Words, image symbols, sound-wave marks and numbers enter from different directions and organize into a coherent data field."
+    },
+    {
+      "id": "cut_scene_03_learning",
+      "source": "scene_03_learning_animation",
+      "in_seconds": 18,
+      "out_seconds": 30,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "A custom neural network appears as connected nodes. Connections progressively strengthen and illuminate, showing how training adjusts internal parameters."
+    },
+    {
+      "id": "cut_scene_04_prediction",
+      "source": "scene_04_prediction_animation",
+      "in_seconds": 30,
+      "out_seconds": 42,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "A user prompt enters a trained model. A clear processing path leads to several possible outputs, with one output resolving into focus."
+    },
+    {
+      "id": "cut_scene_05_applications",
+      "source": "scene_05_applications_animation",
+      "in_seconds": 42,
+      "out_seconds": 53,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "Three restrained graphic vignettes show AI supporting medical research, educational assistance and robotics. Each appears as a distinct visual panel."
+    },
+    {
+      "id": "cut_scene_06_reality",
+      "source": "scene_06_reality_animation",
+      "in_seconds": 53,
+      "out_seconds": 60,
+      "layer": "primary",
+      "transform": {
+        "scale": 1.0,
+        "position": "center",
+        "animation": "native_remotion_scene"
+      },
+      "transition_in": "fade",
+      "transition_out": "dissolve",
+      "transition_duration": 0.35,
+      "backgroundColor": "#F4F1E8",
+      "reason": "The network resolves into a calm final composition. A subtle uncertainty marker appears before the final statement about the limits of prediction."
+    }
+  ],
+  "audio": {
+    "narration": {
+      "segments": []
+    },
+    "sfx": []
+  },
+  "subtitles": {
+    "enabled": true,
+    "style": "sentence",
+    "source": "Composition.tsx",
+    "font": "Inter",
+    "font_size": 27,
+    "color": "#252A2B",
+    "outline_color": "#F4F1E8",
+    "background": "#F4F1E8",
+    "position": "bottom-center",
+    "max_words_per_line": 18
+  },
+  "renderer_family": "explainer-data",
+  "render_runtime": "remotion",
+  "composition_mode": "atelier",
+  "bespoke": {
+    "entry": "projects/ai-works-explainer/index.tsx",
+    "composition_id": "InsideTheMachine",
+    "art_direction": "Warm ivory, graphite, muted teal and restrained amber; editorial typography; measured scientific motion graphics.",
+    "props_path": "/workspaces/OpenMontage/projects/ai-works-explainer/artifacts/props.json",
+    "public_dir": "projects/ai-works-explainer/public",
+    "scale": 0.75,
+    "crf": 18,
+    "concurrency": 2
+  },
+  "metadata": {
+    "project_id": "ai-works-explainer",
+    "duration_seconds": 60,
+    "fps": 30,
+    "visual_only": true,
+    "narration": "Omitted with explicit user approval.",
+    "music": "Omitted with explicit user approval.",
+    "caption_copy": "Matches all six approved script sections verbatim.",
+    "playbook": "clean-professional"
+  }
+}
