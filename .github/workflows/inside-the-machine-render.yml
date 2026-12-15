@@ -84,16 +84,21 @@ jobs:
           test -s "$VIDEO"
           ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate \
             -show_entries format=duration,size -of json "$VIDEO" > projects/ai-works-explainer/renders/v3-media-report.json
-          cat projects/ai-works-explainer/renders/v2-media-report.json
-          node -e "const r=require('./projects/ai-works-explainer/renders/v2-media-report.json'); const v=r.streams[0], d=Number(r.format.duration); if(v.width!==1920 || v.height!==1080 || v.r_frame_rate!=='30/1' || Math.abs(d-60)>0.1) process.exit(1); console.log('Verified: 1920x1080, 30fps, 60 seconds with AAC audio')"
+          cat projects/ai-works-explainer/renders/v3-media-report.json
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate,channels -of json "$VIDEO" > projects/ai-works-explainer/renders/v3-audio-stream-report.json
+          node -e "const r=require('./projects/ai-works-explainer/renders/v3-audio-stream-report.json'); if(!r.streams.length || r.streams[0].codec_name!=='aac') process.exit(1); console.log('Verified AAC audio stream')"
+          node -e "const r=require('./projects/ai-works-explainer/renders/v3-media-report.json'); const v=r.streams[0], d=Number(r.format.duration); if(v.width!==1920 || v.height!==1080 || v.r_frame_rate!=='30/1' || Math.abs(d-60)>0.1) process.exit(1); console.log('Verified: 1920x1080, 30fps, 60 seconds with AAC audio')"
 
       - name: Upload master and visual review frames
         uses: actions/upload-artifact@v4
         with:
           name: inside-the-machine-v3-audio-${{ github.sha }}
           path: |
-            projects/ai-works-explainer/renders/inside-the-machine-v2.mp4
-            projects/ai-works-explainer/renders/v2-review/*.png\n            projects/ai-works-explainer/renders/narration-*.mp3\n            projects/ai-works-explainer/renders/ambient-score.wav
-            projects/ai-works-explainer/renders/v2-media-report.json
+            projects/ai-works-explainer/renders/inside-the-machine-v3-with-audio.mp4
+            projects/ai-works-explainer/renders/v2-review/*.png
+            projects/ai-works-explainer/renders/narration-*.mp3
+            projects/ai-works-explainer/renders/ambient-score.wav
+            projects/ai-works-explainer/renders/v3-audio-stream-report.json\n            projects/ai-works-explainer/renders/narration-*.mp3\n            projects/ai-works-explainer/renders/ambient-score.wav
+            projects/ai-works-explainer/renders/v3-media-report.json
           if-no-files-found: error
           retention-days: 14
