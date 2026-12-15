@@ -49,7 +49,7 @@ def make_score():
 async def main():
     await make_voice()
     score=make_score()
-    video=OUT/"inside-the-machine-v3.mp4"
+    video=OUT/"inside-the-machine-v2.mp4"
     final=OUT/"inside-the-machine-v3-with-audio.mp4"
     inputs=["-i",str(video)]
     for i in range(1,7): inputs += ["-i",str(OUT/f"narration-{i}.mp3")]
