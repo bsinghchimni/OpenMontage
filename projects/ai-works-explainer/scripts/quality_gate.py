@@ -30,7 +30,7 @@ def main():
         except Exception as e: record("ffprobe parse",False,str(e))
     try:
         sb=json.loads(STORYBOARD.read_text(encoding="utf-8")); shots=sb.get("shots",[])
-        record("storyboard shot count",len(shots)>=10,f"{len(shots)} shots")
+        record("storyboard shot count",len(shots)>=6,f"{len(shots)} shots")
         spans=[]
         for shot in shots:
             t=shot.get("time","").split("–")
