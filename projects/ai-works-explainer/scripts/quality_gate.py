@@ -28,6 +28,18 @@ def main():
             record("60 seconds ±0.25",abs(dur-60)<=.25,f"{dur:.3f}s")
             record("audio stream",bool(a),str({k:a.get(k) for k in ("codec_name","sample_rate","channels")} if a else "missing"))
         except Exception as e: record("ffprobe parse",False,str(e))
+    asset_dir=ROOT/"visual-assets"
+    required_assets=["datacenter.jpg","wafer.jpg","robot.jpg","brain.jpg"]
+    try:
+        credits=json.loads((asset_dir/"credits.json").read_text(encoding="utf-8"))
+        credited={item.get("file"):item for item in credits}
+        for name in required_assets:
+            path=asset_dir/name
+            ok=path.exists() and path.stat().st_size>12000 and name in credited
+            record(f"licensed visual asset: {name}",ok,f"{path.stat().st_size if path.exists() else 0} bytes; attribution {'present' if name in credited else 'missing'}")
+        record("asset provenance manifest",len(credits)>=len(required_assets),f"{len(credits)} attributed assets")
+    except Exception as e:
+        record("asset provenance manifest",False,str(e))
     try:
         sb=json.loads(STORYBOARD.read_text(encoding="utf-8")); shots=sb.get("shots",[])
         record("storyboard shot count",len(shots)>=6,f"{len(shots)} shots")
