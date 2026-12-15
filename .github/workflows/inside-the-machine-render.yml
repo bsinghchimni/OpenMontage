@@ -58,10 +58,10 @@ jobs:
       - name: Render six scene review frames
         working-directory: remotion-composer
         run: |
-          mkdir -p ../projects/ai-works-explainer/renders/v2-review
-          for frame in 120 390 720 1080 1425 1695; do
+          mkdir -p ../projects/ai-works-explainer/renders/v3-review
+          for frame in 90 330 600 780 1080 1260 1425 1515 1650 1770; do
             npx remotion still ../projects/ai-works-explainer/index.tsx InsideTheMachine \
-              ../projects/ai-works-explainer/renders/v2-review/scene-${frame}.png \
+              ../projects/ai-works-explainer/renders/v3-review/shot-${frame}.png \
               --frame=${frame} --scale=0.5 --log=error
           done
 
@@ -92,10 +92,10 @@ jobs:
       - name: Upload master and visual review frames
         uses: actions/upload-artifact@v4
         with:
-          name: inside-the-machine-v3-audio-${{ github.sha }}
+          name: inside-the-machine-cinematic-v3-${{ github.sha }}
           path: |
             projects/ai-works-explainer/renders/inside-the-machine-v3-with-audio.mp4
-            projects/ai-works-explainer/renders/v2-review/*.png
+            projects/ai-works-explainer/renders/v3-review/*.png
             projects/ai-works-explainer/renders/narration-*.mp3
             projects/ai-works-explainer/renders/ambient-score.wav
             projects/ai-works-explainer/renders/v3-audio-stream-report.json
